@@ -1,0 +1,12 @@
+{
+  "name": "vantagehunter-server",
+  "version": "1.0.0",
+  "description": "VantageHunter 24/7 signal engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
