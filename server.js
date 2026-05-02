@@ -1,5 +1,5 @@
 // ─── VANTAGEHUNTER 24/7 SIGNAL SERVER ────────────────────────────────────────
-const WebSocket = require("ws");
+// Using built-in WebSocket (Node 18+)
 const https     = require("https");
 const http      = require("http");
 const qs        = require("querystring");

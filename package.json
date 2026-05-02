@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node server.js"
   },
-  "dependencies": {
-    "ws": "^8.16.0"
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
