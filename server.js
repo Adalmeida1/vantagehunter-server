@@ -5,8 +5,8 @@ const http      = require("http");
 const qs        = require("querystring");
 
 // ── CONFIG ────────────────────────────────────────────────────────────────────
-const PUSHOVER_TOKEN = process.env.PUSHOVER_TOKEN || "aoitvhugv8ih9w543w2bbhfjb2dwzy";
-const PUSHOVER_USER  = process.env.PUSHOVER_USER  || "ughuh4d1z58qj3fm7uyxy9c9kvdsad";
+const PUSHOVER_TOKEN = process.env.PUSHOVER_TOKEN || "";
+const PUSHOVER_USER  = process.env.PUSHOVER_USER  || "";
 const ALPACA_KEY     = process.env.ALPACA_KEY     || "";
 const ALPACA_SECRET  = process.env.ALPACA_SECRET  || "";
 
@@ -260,8 +260,8 @@ http.createServer((req, res) => {
 
 
 // ── CONFIG — set as Railway environment variables ─────────────────────────────
-const PUSHOVER_TOKEN = process.env.PUSHOVER_TOKEN || "aoitvhugv8ih9w543w2bbhfjb2dwzy";
-const PUSHOVER_USER  = process.env.PUSHOVER_USER  || "ughuh4d1z58qj3fm7uyxy9c9kvdsad";
+const PUSHOVER_TOKEN = process.env.PUSHOVER_TOKEN || "";
+const PUSHOVER_USER  = process.env.PUSHOVER_USER  || "";
 const ALPACA_KEY     = process.env.ALPACA_KEY     || "";
 const ALPACA_SECRET  = process.env.ALPACA_SECRET  || "";
 
